@@ -1,0 +1,4 @@
+- [x] Fix package for `Localization` in `MainActivity.kt`
+- [x] Remove redundant `NewPipe.init` call in `MainActivity.kt`
+- [x] Remove duplicate `prefsManager` assignment in `MainActivity.kt`
+- [x] Verify build with `./gradlew :app:compileDebugKotlin`

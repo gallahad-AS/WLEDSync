@@ -1,0 +1,15 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath("com.chaquo.python:gradle:17.0.0")
+    }
+}
+
+plugins {
+    id("com.android.application") version "9.3.1" apply false
+    id("org.jetbrains.kotlin.plugin.compose") version "2.4.10" apply false
+    id("com.chaquo.python") version "17.0.0" apply false // Correct plugin ID and version
+}
